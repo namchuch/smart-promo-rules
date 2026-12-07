@@ -11,7 +11,7 @@ p,li{color:var(--fg)}.sub{color:var(--muted);margin:0 0 28px}a{color:var(--link)
 ul{padding-left:22px}footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 </style></head><body><main><nav><a href="./">Smart Promo Rules</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
 <h1>Privacy Policy</h1>
-<p class="sub">Last updated: 24 November 2026</p>
+<p class="sub">Last updated: 7 December 2026</p>
 <p>This policy explains what information Smart Promo Rules ("the app") handles when a merchant installs it on a Shopify store.</p>
 <h2>Information the app accesses</h2>
 <ul>
@@ -19,11 +19,16 @@ ul{padding-left:22px}footer{margin-top:56px;padding-top:16px;border-top:1px soli
 <li><strong>Cart contents at checkout.</strong> While Shopify calculates discounts, the app's function receives the cart lines (quantities, prices, product and collection membership) in order to compute the discount. This runs inside Shopify's infrastructure.</li>
 <li><strong>Interface language.</strong> The language chosen for the app's forms is stored as a setting on the store.</li>
 </ul>
-<p>The app does not request access to customer records, orders, or any personal information.</p>
+<p><strong>Customer loyalty fields (optional feature).</strong> If a store uses the loyalty club discount, the app's function also reads, for the customer who owns the cart, the loyalty fields that the store's own loyalty program keeps on the customer record: birthday month, whether this year's birthday benefit was already used, a temporary pause flag, and a pending exchange credit. They are used only to decide whether that customer's discount applies in that cart.</p>
+<p>The app does not access customer names, email addresses, phone numbers, postal addresses or order history.</p>
 <h2>Information the app stores</h2>
-<p>The app does not operate a database of its own and does not store personal information about a merchant's customers. Its settings are kept in Shopify metafields that belong to the merchant's store.</p>
+<p>The app does not operate a database of its own and does not store, copy or log personal information about a merchant's customers. The loyalty fields above are read inside Shopify at the moment a discount is calculated and are not kept by the app afterwards, so no retention period applies. The app's settings are kept in Shopify metafields that belong to the merchant's store.</p>
+<h2>Security</h2>
+<p>All communication between Shopify and the app is encrypted in transit (TLS). The app holds no customer data at rest.</p>
+<h2>Agreement with merchants</h2>
+<p>By installing the app, a merchant agrees that the app processes the information described on this page, on the merchant's behalf and only for the purposes described here. The merchant remains the controller of its customers' data.</p>
 <h2>Sharing</h2>
-<p>The app does not sell or share personal information with third parties.</p>
+<p>The app does not sell or share personal information with third parties, and does not use it for marketing or advertising.</p>
 <h2>Data requests and deletion</h2>
 <p>Because the app keeps no customer data, there is nothing to export or delete on our side. The app responds to Shopify's mandatory privacy webhooks (customer data request, customer redact, shop redact). Uninstalling the app removes its access to the store.</p>
 <h2>Changes</h2>
